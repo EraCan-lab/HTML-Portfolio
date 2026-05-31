@@ -1,0 +1,58 @@
+body{
+    background-color: blanchedalmond;
+}
+
+.trust{
+    width: 600px;
+    height: 400px;
+    margin: 50px 0 0 650px;
+    border: 10px solid rgba(223, 226, 21, 0.589);
+    border-radius: 30px;
+}
+
+.first{
+    text-align: center;
+    padding-top: 30px;
+}
+
+.second{
+    text-align: center;
+}
+
+.third{
+    text-align: center;
+}
+
+.fourth{
+    text-align: center;
+}
+
+
+@media(max-width: 415px){
+
+    .trust{
+        width: 200px;
+        height: 150px;
+        margin: 100px 0 0 100px;
+        border: 5px solid rgba(223, 226, 21, 0.589);
+        border-radius: 20px;
+    }
+
+    .first{
+        padding-top: 15px;
+    }
+
+    .form{
+        font-size: 15px;
+        margin-bottom: 10px;
+
+        input{
+            width: 50px;
+        }
+
+        button{
+            width: 75px;
+            font-size: 10px;
+        }
+    }
+}
